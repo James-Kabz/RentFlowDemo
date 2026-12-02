@@ -5,3 +5,5 @@ out/
 .DS_Store
 .openai/*.local.json
 next-env.d.ts
+.vercel
+.env*
